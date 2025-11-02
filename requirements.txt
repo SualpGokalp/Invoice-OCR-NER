@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+
+# OCR
+pytesseract
+opencv-python-headless
+numpy
+
+# UI
+streamlit
+fpdf
+requests
